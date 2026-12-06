@@ -1,0 +1,2 @@
+# optional: enables tests/test_quantlib_crosscheck.py (independent reference implementation)
+QuantLib==1.44

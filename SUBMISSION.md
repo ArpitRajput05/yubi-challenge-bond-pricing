@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Arpit Rajput
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** [GitHub Repository URL]
-**Target Commit Hash:** [Target Commit SHA]
+**Institution & Roll Identifier:** Vellore Institute of Technology Bhopal | 23BCE10530
+**GitHub Repository Link:** https://github.com/ArpitRajput05/yubi-challenge-bond-pricing
+**Target Commit Hash:** Frozen `main` HEAD at cutoff (verified via `git rev-parse HEAD`)
 
 ## 1. Problem Definition
 Given a bond term sheet (face, coupon, frequency, issue/maturity dates, day-count, business-day convention), market data (yield or clean price, zero curve), and settlement date, compute deterministic clean/dirty prices, accrued interest, yield-to-maturity, rate-risk sensitivities, and price elasticity at high throughput.
